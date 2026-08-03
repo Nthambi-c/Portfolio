@@ -42,7 +42,7 @@ const projects = [
     "GitHub Pages",
   ],
   liveUrl: "https://nthambi-c.github.io/Javascript-Playground/",
-  repoUrl: "https://nthambi-c.github.io/Javascript-Playground/",
+  repoUrl: "https://nthambi-c.github.io/Javascript-Playground",
   icon: <FileCode2 className="h-6 w-6 text-teal" />,
 },
 ]
