@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { Button } from "@/components ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components ui/card";
 import { Badge } from "@/components ui/badge";
-import { ExternalLink, Github, ShoppingBag, Code } from "lucide-react";
+import { ExternalLink, Github, ShoppingBag, Code, FileCode2 } from "lucide-react";
 
 export const Route = createFileRoute("/project")({
   head: () => ({
@@ -27,15 +27,25 @@ const projects = [
     repoUrl: "https://github.com/Nthambi-c/ecommerce-website",
     icon: <ShoppingBag className="h-6 w-6 text-teal" />,
   },
-];
-
-const upcomingProjects = [
   {
-    title: "Personal Portfolio V2",
-    description: "A more advanced portfolio built with React, exploring component-based architecture and modern tooling.",
-    icon: <Code className="h-6 w-6 text-coral" />,
-  },
-];
+  title: "JavaScript Playground",
+  status: "Completed",
+  description:
+    "A collection of interactive JavaScript applications built while learning core web development concepts. Includes a Calculator, Banking Mini App, Todo List, Greeting App, Counter, Guessing Game and Form Validation. The project demonstrates DOM manipulation, event handling, arrays, objects and Local Storage.",
+  technologies: [
+    "HTML5",
+    "CSS3",
+    "JavaScript",
+    "DOM",
+    "Local Storage",
+    "Git",
+    "GitHub Pages",
+  ],
+  liveUrl: "https://nthambi-c.github.io/random-programming/",
+  repoUrl: "https://github.com/Nthambi-C/random-programming",
+  icon: <FileCode2 className="h-6 w-6 text-teal" />,
+},
+]
 
 function ProjectsPage() {
   return (
@@ -91,21 +101,6 @@ function ProjectsPage() {
             </Card>
           ))}
 
-          {upcomingProjects.map((project) => (
-            <Card key={project.title} className="card-elevated border-dashed">
-              <CardHeader className="pb-4">
-                <div className="flex items-center gap-3">
-                  <div className="flex h-12 w-12 items-center justify-center rounded-lg bg-secondary">
-                    {project.icon}
-                  </div>
-                  <CardTitle className="text-xl">{project.title}</CardTitle>
-                </div>
-              </CardHeader>
-              <CardContent>
-                <p className="text-muted-foreground">{project.description}</p>
-              </CardContent>
-            </Card>
-          ))}
         </div>
       </div>
     </div>
