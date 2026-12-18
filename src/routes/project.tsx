@@ -43,7 +43,26 @@ const projects = [
   ],
  liveUrl: "https://nthambi-c.github.io/Javascript-Playground/",
 repoUrl: "https://github.com/Nthambi-C/Javascript-Playground",
-  icon: <FileCode2 className="h-6 w-6 text-teal" />,
+    icon: <FileCode2 className="h-6 w-6 text-teal" />,
+},
+{
+  title: "Maas Cafe",
+  status: "Ongoing",
+  description:
+    "A responsive café website built with Next.js, React, TypeScript and Tailwind CSS. Features an interactive menu, shopping cart and table reservation system integrated with Supabase.",
+  technologies: [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "Supabase",
+    "Git",
+    "GitHub",
+    "Vercel",
+  ],
+  liveUrl: "https://maas-cafe-three.vercel.app/",
+  repoUrl: "https://github.com/Nthambi-c/maas-cafe",
+  icon: <Code className="h-6 w-6 text-teal" />,
 },
 ]
 
